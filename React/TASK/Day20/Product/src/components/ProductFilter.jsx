@@ -22,8 +22,8 @@ const ProductFilter = () => {
 
   const categories = [...new Set(products.map(item => item.category))];
 
-  let filteredProducts = products.filter(item =>
-    item.title.toLowerCase().includes(search.toLowerCase())
+  let filteredProducts = products.filter(e =>
+    e.title.toLowerCase().includes(search.toLowerCase())
   );
 
   if (category !== "all") {
