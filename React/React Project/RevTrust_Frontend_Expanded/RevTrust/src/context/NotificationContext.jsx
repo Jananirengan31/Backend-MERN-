@@ -1,0 +1,1 @@
+import {createContext,useContext,useState} from 'react';const Context=createContext(null);export function NotificationProvider({children}){const [items,setItems]=useState([]);return <Context.Provider value={{items,setItems}}>{children}</Context.Provider>}export const useNotification=()=>useContext(Context);

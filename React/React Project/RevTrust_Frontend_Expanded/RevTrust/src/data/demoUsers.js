@@ -1,0 +1,1 @@
+export default [{name:'Demo Customer',email:'customer@revtrust.demo',role:'customer'},{name:'Demo Admin',email:'admin@revtrust.demo',role:'admin'},{name:'Demo Moderator',email:'moderator@revtrust.demo',role:'moderator'}];

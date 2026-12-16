@@ -1,0 +1,2 @@
+import WorkspacePage from '../../components/common/WorkspacePage';
+export default function InvestigationQueue(){return <WorkspacePage title={"Investigation Queue"} description={"Prioritise flagged products and assign cases for manual review."} columns={["Case", "Reason", "Assignee", "Status"]} items={[{"case": "RV-1024", "reason": "Rating burst", "assignee": "Unassigned", "status": "Pending"}, {"case": "RV-1025", "reason": "Repeated text", "assignee": "Moderator A", "status": "In progress"}]} storageKey={"revtrust_investigationqueue"}/>}

@@ -1,0 +1,1 @@
+import {Navigate,Outlet} from 'react-router-dom';export default function ProtectedRoute(){const session=localStorage.getItem('revtrust_session');return session?<Outlet/>:<Navigate to="/login" replace/>}

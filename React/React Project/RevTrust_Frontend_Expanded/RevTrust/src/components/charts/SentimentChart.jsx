@@ -1,0 +1,1 @@
+export default function SentimentChart(){return <div className="rounded-2xl border border-[#ECE6F5] bg-white p-5"><h3 className="font-semibold text-[#32145F]">Sentiment breakdown</h3><p className="mt-2 text-sm text-[#8A8098]">Sentiment distribution will appear after reviews are imported.</p></div>}

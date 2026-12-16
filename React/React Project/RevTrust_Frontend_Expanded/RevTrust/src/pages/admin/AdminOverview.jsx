@@ -1,0 +1,2 @@
+import WorkspacePage from '../../components/common/WorkspacePage';
+export default function AdminOverview(){return <WorkspacePage title={"Admin Workspace"} description={"Manage platform operations, users and review investigations."} columns={["Workspace item", "Area", "Owner", "Status"]} items={[{"workspace item": "Review moderation queue", "area": "Moderation", "owner": "Admin team", "status": "Active"}, {"workspace item": "User access review", "area": "Accounts", "owner": "Admin team", "status": "Pending"}]} storageKey={"revtrust_adminoverview"}/>}

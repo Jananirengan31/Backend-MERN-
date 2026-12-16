@@ -1,0 +1,2 @@
+import WorkspacePage from '../../components/common/WorkspacePage';
+export default function AssignedInvestigations(){return <WorkspacePage title={"Assigned Investigations"} description={"Work through cases assigned to your moderation account."} columns={["Case", "Product", "Priority", "Status"]} items={[{"case": "RV-1025", "product": "Soundcore Life Q20", "priority": "Medium", "status": "In progress"}, {"case": "RV-1028", "product": "Noise ColorFit", "priority": "High", "status": "Pending"}]} storageKey={"revtrust_assignedinvestigations"}/>}

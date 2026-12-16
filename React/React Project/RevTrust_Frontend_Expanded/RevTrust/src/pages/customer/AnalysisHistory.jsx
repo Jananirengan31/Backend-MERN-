@@ -1,0 +1,2 @@
+import WorkspacePage from '../../components/common/WorkspacePage';
+export default function AnalysisHistory(){return <WorkspacePage title={"Analysis History"} description={"Access previous product analyses and imported review datasets."} columns={["Analysis", "Source", "Reviews", "Status"]} items={[{"analysis": "Soundcore Life Q20", "source": "Amazon URL", "reviews": "428", "status": "Completed"}, {"analysis": "Noise ColorFit", "source": "CSV upload", "reviews": "316", "status": "Completed"}]} storageKey={"revtrust_analysishistory"}/>}

@@ -1,0 +1,2 @@
+import WorkspacePage from '../../components/common/WorkspacePage';
+export default function ReviewMonitoring(){return <WorkspacePage title={"Review Monitoring"} description={"Monitor imported review datasets and their current risk labels."} columns={["Product", "Marketplace", "Flagged reviews", "Status"]} items={[{"product": "Noise ColorFit", "marketplace": "Flipkart", "flagged reviews": "24", "status": "Investigate"}, {"product": "Soundcore Q20", "marketplace": "Amazon", "flagged reviews": "11", "status": "Monitoring"}]} storageKey={"revtrust_reviewmonitoring"}/>}

@@ -1,0 +1,2 @@
+import WorkspacePage from '../../components/common/WorkspacePage';
+export default function AuditLogs(){return <WorkspacePage title={"Audit Logs"} description={"Track key workspace actions and data changes in this browser prototype."} columns={["Event", "Module", "Actor", "Status"]} items={[{"event": "CSV dataset imported", "module": "Data", "actor": "Demo Customer", "status": "Completed"}, {"event": "Investigation assigned", "module": "Moderation", "actor": "Demo Admin", "status": "Completed"}]} storageKey={"revtrust_auditlogs"}/>}

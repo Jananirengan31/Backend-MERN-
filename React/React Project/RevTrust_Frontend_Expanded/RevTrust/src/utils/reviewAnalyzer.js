@@ -1,0 +1,2 @@
+const suspiciousTerms=['excellent product','best product ever','must buy','100% recommended'];
+export function analyseReview(review={}){const text=String(review.reviewText||review.reviewtext||review.review||'').toLowerCase();const repeated=suspiciousTerms.some(term=>text.includes(term));const rating=Number(review.rating)||0;const risk=repeated||(rating===5&&text.length<18)?'Medium':'Low';return {sentiment:rating>=4?'Positive':rating===3?'Neutral':'Negative',risk,signals:repeated?['Promotional wording']:[]}}

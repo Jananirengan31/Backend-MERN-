@@ -1,0 +1,1 @@
+import {createContext,useContext,useState} from 'react';const Context=createContext(null);export function ProductProvider({children}){const [items,setItems]=useState([]);return <Context.Provider value={{items,setItems}}>{children}</Context.Provider>}export const useProduct=()=>useContext(Context);

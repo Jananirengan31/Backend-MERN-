@@ -1,0 +1,1 @@
+export default function EmptyState({title='Nothing here yet',description='Your records will appear here when available.'}){return <div className="rounded-2xl border border-dashed border-[#DCCFEA] bg-white p-10 text-center"><p className="font-semibold text-[#4C405C]">{title}</p><p className="mt-2 text-sm text-[#8A8098]">{description}</p></div>}

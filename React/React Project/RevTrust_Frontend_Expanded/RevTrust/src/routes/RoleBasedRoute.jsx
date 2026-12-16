@@ -1,0 +1,1 @@
+import {Navigate,Outlet} from 'react-router-dom';export default function RoleBasedRoute({role}){let user=null;try{user=JSON.parse(localStorage.getItem('revtrust_session'))}catch{}return user?.role===role?<Outlet/>:<Navigate to="/login" replace/>}

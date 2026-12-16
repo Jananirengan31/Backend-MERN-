@@ -1,0 +1,2 @@
+import WorkspacePage from '../../components/common/WorkspacePage';
+export default function Notifications(){return <WorkspacePage title={"Notifications"} description={"Review product alerts, import updates and investigation reminders."} columns={["Notification", "Type", "Priority", "Status"]} items={[{"notification": "Unusual rating concentration detected", "type": "Product alert", "priority": "High", "status": "Unread"}, {"notification": "CSV import completed", "type": "Import", "priority": "Normal", "status": "Read"}]} storageKey={"revtrust_notifications"}/>}
