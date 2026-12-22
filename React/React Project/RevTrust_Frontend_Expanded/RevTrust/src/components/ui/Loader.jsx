@@ -1,1 +1,0 @@
-export default function Loader(){return <div className="flex items-center justify-center p-10"><div className="h-8 w-8 animate-spin rounded-full border-4 border-violet-200 border-t-violet-700"/></div>}

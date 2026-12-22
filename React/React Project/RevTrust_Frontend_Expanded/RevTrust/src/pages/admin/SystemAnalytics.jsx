@@ -1,2 +1,0 @@
-import WorkspacePage from '../../components/common/WorkspacePage';
-export default function SystemAnalytics(){return <WorkspacePage title={"System Analytics"} description={"Review platform usage summaries and operational activity."} columns={["Metric", "Current value", "Period", "Status"]} items={[{"metric": "Imported datasets", "current value": "18", "period": "This month", "status": "Updated"}, {"metric": "Open investigations", "current value": "6", "period": "Current", "status": "In progress"}]} storageKey={"revtrust_systemanalytics"}/>}

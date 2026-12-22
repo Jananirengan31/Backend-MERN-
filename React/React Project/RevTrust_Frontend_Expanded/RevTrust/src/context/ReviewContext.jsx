@@ -1,1 +1,0 @@
-import {createContext,useContext,useState} from 'react';const Context=createContext(null);export function ReviewProvider({children}){const [items,setItems]=useState([]);return <Context.Provider value={{items,setItems}}>{children}</Context.Provider>}export const useReview=()=>useContext(Context);

@@ -1,2 +1,0 @@
-import WorkspacePage from '../../components/common/WorkspacePage';
-export default function InvestigationDetails(){return <WorkspacePage title={"Investigation Details"} description={"Review case evidence, record findings and update investigation status."} columns={["Case", "Evidence", "Reviewer", "Status"]} items={[{"case": "RV-1025", "evidence": "Repeated phrase match", "reviewer": "Moderator A", "status": "In progress"}]} storageKey={"revtrust_investigationdetails"}/>}

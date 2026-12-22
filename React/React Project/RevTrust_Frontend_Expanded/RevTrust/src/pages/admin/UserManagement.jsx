@@ -1,2 +1,0 @@
-import WorkspacePage from '../../components/common/WorkspacePage';
-export default function UserManagement(){return <WorkspacePage title={"User Management"} description={"Review demo accounts and manage access within the frontend prototype."} columns={["User", "Email", "Role", "Status"]} items={[{"user": "Demo Customer", "email": "customer@revtrust.demo", "role": "Customer", "status": "Active"}, {"user": "Demo Moderator", "email": "moderator@revtrust.demo", "role": "Moderator", "status": "Active"}]} storageKey={"revtrust_usermanagement"}/>}
